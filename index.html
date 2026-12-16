@@ -1,0 +1,107 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management System</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <div>
+        <h2>Student Dashboard</h2>
+        <p>Manage your students efficiently</p>
+    </div>
+    <div class="admin">Admin 👤</div>
+</header>
+
+<div class="container">
+
+    <!-- Add Student Form -->
+    <div class="card">
+        <h3>🎓 Add New Student</h3>
+        <p class="subtitle">Enter student details below</p>
+
+        <form id="studentForm">
+
+            <div class="form-row">
+
+                <div>
+                    <label>Full Name *</label>
+                    <input type="text" id="name"
+                    placeholder="Enter full name" required>
+                </div>
+
+                <div>
+                    <label>Roll Number *</label>
+                    <input type="text" id="roll"
+                    placeholder="Enter roll number" required>
+                </div>
+
+                <div>
+                    <label>Mobile Number *</label>
+                    <input type="tel" id="mobile"
+                    placeholder="Enter mobile number"
+                    pattern="[0-9]{10}" maxlength="10" required>
+                </div>
+
+            </div>
+
+            <div class="buttons">
+                <button type="submit" class="add-btn">
+                    + Add Student
+                </button>
+
+                <button type="reset" class="reset-btn">
+                    ↻ Reset
+                </button>
+            </div>
+
+        </form>
+    </div>
+
+    <!-- Student Records -->
+    <div class="card">
+
+        <div class="table-heading">
+            <div>
+                <h3>📋 Student Records</h3>
+                <p class="subtitle">View and manage registered students</p>
+            </div>
+
+            <input type="text" id="search"
+            class="search" placeholder="Search students...">
+        </div>
+
+        <div class="table-responsive">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Roll No</th>
+                        <th>Student Name</th>
+                        <th>Mobile Number</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+
+                <tbody id="studentList"></tbody>
+            </table>
+        </div>
+
+    </div>
+
+</div>
+
+<footer>
+    <span id="total">Total Students: 0</span>
+    <span>EduManage Student Portal</span>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
